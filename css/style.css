@@ -306,7 +306,7 @@ section h2 {
 
 .hero-photo img {
   width: 100%;
-  max-width: 340px;
+  max-width: 200px; /* small on phones so the name and intro stay above the fold (AC-01) */
   aspect-ratio: 4 / 5;
   object-fit: cover;
   border-radius: var(--radius);
@@ -646,6 +646,10 @@ section h2 {
 
   .hero-photo {
     order: 0;
+  }
+
+  .hero-photo img {
+    max-width: 340px;
   }
 
   .media-card {
