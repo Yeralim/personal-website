@@ -23,7 +23,7 @@
     "greeting": "Hello, I am",
     "name": "Bolyskhan Yeralim",
     "intro": "3rd-year Computer Science and Software student at Kazakh-British Technical University (KBTU). I build software, mentor young robotics engineers and play football.",
-    "portraitAlt": "Portrait of Bolyskhan Yeralim",
+    "portraitAlt": "Bolyskhan Yeralim on a mountain hike",
     "projectsBtn": "Projects",
     "contactBtn": "Contact"
   },
@@ -136,12 +136,12 @@
   "robotics": {
     "title": "Robotics and Mentoring",
     "text": "I competed in FIRST Tech Challenge (FTC) Central Asia with my school robotics team. Today I mentor kids in robotics. I teach them LEGO building and coding, but also that FIRST is not only about robots: its main purpose is to motivate people to learn, to develop communication and soft skills, and to inspire others.",
-    "imgAlt": "A competition robot built by the FTC team"
+    "imgAlt": "A LEGO robot on a robotics competition field"
   },
   "activities": {
     "title": "Football and Activities",
     "text": "Football has been part of my life for years: I played for my school team and for the KBTU university team in my first year.",
-    "imgAlt": "Football on the pitch"
+    "imgAlt": "Team photo of a football team at the Alma Cup 2025 tournament"
   },
   "projects": {
     "title": "Projects",
