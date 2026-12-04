@@ -136,7 +136,7 @@
   "robotics": {
     "title": "Robotics and Mentoring",
     "text": "I competed in FIRST Tech Challenge (FTC) Central Asia with my school robotics team. Today I mentor kids in robotics. I teach them LEGO building and coding, but also that FIRST is not only about robots: its main purpose is to motivate people to learn, to develop communication and soft skills, and to inspire others.",
-    "imgAlt": "Children building and programming a LEGO robot"
+    "imgAlt": "A competition robot built by the FTC team"
   },
   "activities": {
     "title": "Football and Activities",
@@ -148,24 +148,21 @@
     "view": "View on GitHub",
     "p1": {
       "name": "Smart Campus Room Availability Checker",
-      "desc": "A Python module that checks whether a campus room can be booked: validates time and duration, detects overlapping bookings and blocked rooms. Built from acceptance criteria and covered by unit tests (Software Engineering course).",
-      "stack": "Stack"
+      "desc": "A Python module that checks whether a campus room can be booked: validates time and duration, detects overlapping bookings and blocked rooms. Built from acceptance criteria and covered by unit tests (Software Engineering course)."
     },
     "p2": {
       "name": "Banking Database System",
-      "desc": "PostgreSQL database for a banking scenario: customers, accounts and transactions with constraints, a money-transfer stored procedure, reporting views, audit logging and performance indexes (Databases course).",
-      "stack": "Stack"
+      "desc": "PostgreSQL database for a banking scenario: customers, accounts and transactions with constraints, a money-transfer stored procedure, reporting views, audit logging and performance indexes (Databases course)."
     },
     "p3": {
       "name": "Online Shop REST API",
-      "desc": "Back-end API for an online shop with products and categories, built with Django REST Framework and tested with a Postman collection (Web Development course).",
-      "stack": "Stack"
+      "desc": "Back-end API for an online shop with products and categories, built with Django REST Framework and tested with a Postman collection (Web Development course)."
     },
     "p4": {
       "name": "Python Games and Phonebook (PP2)",
-      "desc": "Programming Principles II labs: Snake, Racer and Paint games in Pygame, plus a phonebook app connected to PostgreSQL.",
-      "stack": "Stack"
-    }
+      "desc": "Programming Principles II labs: Snake, Racer and Paint games in Pygame, plus a phonebook app connected to PostgreSQL."
+    },
+    "stack": "Stack"
   },
   "plans": {
     "title": "Future Plans",
@@ -180,7 +177,7 @@
   },
   "footer": {
     "copyright": "© 2026 Bolyskhan Yeralim. All rights reserved.",
-    "credits": "Fonts by Google Fonts, icons by Lucide."
+    "credits": "Font: Inter (Google Fonts, SIL OFL). Icons: Lucide (ISC)."
   },
   "notice": {
     "loadError": "The translation file failed to load. Text may be incomplete."
