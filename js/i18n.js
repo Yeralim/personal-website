@@ -91,6 +91,20 @@
       });
     });
 
+    // Page title and meta description (NFR-08, AC-02)
+    var title = lookup(dict, 'meta.title');
+    if (typeof title === 'string') document.title = title;
+    var metaDesc = document.querySelector('meta[name="description"]');
+    var desc = lookup(dict, 'meta.description');
+    if (metaDesc && typeof desc === 'string') metaDesc.setAttribute('content', desc);
+
+    // Show which language is active (visually and for screen readers)
+    document.querySelectorAll('.lang-btn').forEach(function (btn) {
+      var isActive = btn.getAttribute('data-lang') === lang;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+    });
+
     document.documentElement.lang = lang;
     document.dispatchEvent(new CustomEvent('langchange', { detail: { lang: lang } }));
     readyCallbacks.splice(0).forEach(function (fn) { fn(); });
@@ -101,14 +115,17 @@
     if (notice) notice.hidden = false;
   }
 
-  function setLanguage(lang, options) {
-    options = options || {};
-    current = lang;
-    try { localStorage.setItem('lang', lang); } catch (e) { /* ignore */ }
+  function setLanguage(lang) {
+    if (SUPPORTED.indexOf(lang) === -1) lang = FALLBACK;
 
     Promise.all([fetchDict(FALLBACK), fetchDict(lang)])
       .then(function (results) {
         enDict = results[0];
+        // Switch only after the dictionary loaded, so a failed load keeps the current language.
+        current = lang;
+        try { localStorage.setItem('lang', lang); } catch (e) { /* ignore */ }
+        var notice = document.getElementById('load-notice');
+        if (notice) notice.hidden = true;
         apply(lang);
       })
       .catch(function () {
@@ -120,7 +137,6 @@
 
   function init() {
     var start = detectLanguage();
-    try { localStorage.setItem('lang', start); } catch (e) { /* ignore */ }
 
     document.querySelectorAll('.lang-btn').forEach(function (btn) {
       btn.addEventListener('click', function () {
@@ -157,4 +173,12 @@
     get current() { return current; },
     get currentDict() { return cache[current] || null; }
   };
+
+  // Start translating as soon as the DOM is ready. Bolt's version defined init()
+  // but never called it, so the language buttons and dynamic cards did nothing.
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
 })();
