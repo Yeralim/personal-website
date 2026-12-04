@@ -1,0 +1,11 @@
+# InfinityFree / Apache settings
+ErrorDocument 404 /404.html
+
+# Serve JSON and text as UTF-8 so Kazakh letters display correctly
+AddDefaultCharset UTF-8
+AddType application/json;charset=UTF-8 .json
+
+# Force HTTPS (enable after the free SSL certificate is active)
+# RewriteEngine On
+# RewriteCond %{HTTPS} off
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]

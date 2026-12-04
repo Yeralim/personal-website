@@ -19,6 +19,7 @@
   var lang = detect();
   document.documentElement.lang = lang;
   var dict = T[lang];
+  document.title = '404 - ' + dict.title;
   var els = document.querySelectorAll('[data-i18n]');
   for (var i = 0; i < els.length; i++) {
     var k = els[i].getAttribute('data-i18n');
