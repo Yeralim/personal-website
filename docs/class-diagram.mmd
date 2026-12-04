@@ -1,0 +1,41 @@
+classDiagram
+    class Page {
+        +index.html
+        +sections: home, about, subjects, robotics, activities, projects, plans, contact
+    }
+    class I18n {
+        -current: string
+        -cache: Object
+        -enDict: Object
+        +init()
+        +setLanguage(code)
+        +refresh()
+        +onReady(fn)
+        -detectLanguage() string
+        -fetchDict(code) Promise
+        -apply(code)
+    }
+    class LanguageFile {
+        +kk.json
+        +ru.json
+        +en.json
+        +key: text
+    }
+    class MainUI {
+        +renderSubjects()
+        +renderProjects()
+        +initMenu()
+        +initSmoothScroll()
+        +initActiveSection()
+        +observeReveals()
+    }
+    class Storage {
+        <<browser localStorage>>
+        +lang: string
+    }
+
+    Page --> I18n : data-i18n keys
+    Page --> MainUI
+    MainUI --> I18n : onReady / refresh
+    I18n --> LanguageFile : fetch
+    I18n --> Storage : save / read choice

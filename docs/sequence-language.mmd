@@ -1,0 +1,25 @@
+sequenceDiagram
+    actor V as Visitor
+    participant UI as index.html (header)
+    participant I as i18n.js
+    participant LS as localStorage
+    participant S as InfinityFree server
+
+    V->>UI: Opens site
+    UI->>I: init()
+    I->>LS: getItem("lang")
+    LS-->>I: "ru" or null
+    I->>S: GET /lang/ru.json
+    S-->>I: JSON dictionary
+    I->>UI: fill all [data-i18n], set html lang="ru"
+    V->>UI: Clicks "KK"
+    UI->>I: setLanguage("kk")
+    I->>S: GET /lang/kk.json
+    alt file loaded
+        S-->>I: JSON dictionary
+        I->>UI: replace texts, title, alt, meta
+        I->>LS: setItem("lang", "kk")
+    else network error
+        S-->>I: error
+        I->>UI: keep current language, show short notice
+    end
