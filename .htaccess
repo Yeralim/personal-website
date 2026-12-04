@@ -5,7 +5,8 @@ ErrorDocument 404 /404.html
 AddDefaultCharset UTF-8
 AddType application/json;charset=UTF-8 .json
 
-# Force HTTPS (enable after the free SSL certificate is active)
-# RewriteEngine On
-# RewriteCond %{HTTPS} off
-# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# Force HTTPS (SSL verified active on 2026-12-05)
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
