@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="">
+  <title>Bolyskhan Yeralim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <meta property="og:image" content="https://bolt.new/static/og_default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" data-i18n="header.logo" aria-label="Bolyskhan Yeralim home">BY</a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home" data-i18n="nav.home">Home</a></li>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+          <li><a href="#robotics" data-i18n="nav.robotics">Robotics</a></li>
+          <li><a href="#activities" data-i18n="nav.activities">Activities</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" data-i18n-aria-label="header.langGroup" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="kk">KK</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="site-nav" data-i18n-aria-label="header.menuOpen" aria-label="Open menu">
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="load-notice" id="load-notice" role="status" hidden data-i18n="notice.loadError">Translation file failed to load.</div>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-photo reveal">
+          <img src="img/portrait.webp" alt="Portrait of Bolyskhan Yeralim" data-i18n-alt="home.portraitAlt" width="400" height="500">
+        </div>
+        <div class="hero-text reveal">
+          <p class="hero-greeting" data-i18n="home.greeting">Hello, I am</p>
+          <h1 data-i18n="home.name">Bolyskhan Yeralim</h1>
+          <p class="hero-intro" data-i18n="home.intro">3rd-year Computer Science and Software student at Kazakh-British Technical University (KBTU). I build software, mentor young robotics engineers and play football.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" data-i18n="home.projectsBtn">Projects</a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="home.contactBtn">Contact</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 data-i18n="about.title">About and Education</h2>
+        <div class="grid-2">
+          <article class="card reveal">
+            <h3 data-i18n="about.kbtuTitle">Kazakh-British Technical University (KBTU), Almaty</h3>
+            <p data-i18n="about.kbtuText">Computer Science and Software, 3rd year.</p>
+          </article>
+          <article class="card reveal">
+            <h3 data-i18n="about.rphmsTitle">Republican Physics and Mathematics School (RPhMS)</h3>
+            <p data-i18n="about.rphmsText">Graduated with honours (diploma with distinction).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUBJECTS -->
+    <section id="subjects" class="section">
+      <div class="container">
+        <h2 data-i18n="subjects.title">Completed Subjects</h2>
+        <div class="grid-2" id="subjects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ROBOTICS -->
+    <section id="robotics" class="section">
+      <div class="container">
+        <h2 data-i18n="robotics.title">Robotics and Mentoring</h2>
+        <div class="media-card reveal">
+          <img src="img/robotics.webp" alt="Children building and programming a LEGO robot" data-i18n-alt="robotics.imgAlt" loading="lazy" width="600" height="400">
+          <p data-i18n="robotics.text">I competed in FIRST Tech Challenge (FTC) Central Asia with my school robotics team. Today I mentor kids in robotics. I teach them LEGO building and coding, but also that FIRST is not only about robots: its main purpose is to motivate people to learn, to develop communication and soft skills, and to inspire others.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTIVITIES -->
+    <section id="activities" class="section">
+      <div class="container">
+        <h2 data-i18n="activities.title">Football and Activities</h2>
+        <div class="media-card media-reverse reveal">
+          <img src="img/football.webp" alt="Football on the pitch" data-i18n-alt="activities.imgAlt" loading="lazy" width="600" height="400">
+          <p data-i18n="activities.text">Football has been part of my life for years: I played for my school team and for the KBTU university team in my first year.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 data-i18n="projects.title">Projects</h2>
+        <div class="grid-2" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- PLANS -->
+    <section id="plans" class="section">
+      <div class="container">
+        <h2 data-i18n="plans.title">Future Plans</h2>
+        <div class="card card-wide reveal">
+          <p data-i18n="plans.text">In the coming years I want to keep growing academically and strengthen my results at KBTU. My next goal is an internship in my field, ideally in Data Science, where I can apply my background in mathematics, statistics, databases and machine learning to real data.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 data-i18n="contact.title">Contact</h2>
+        <div class="card card-wide reveal">
+          <ul class="contact-links">
+            <li>
+              <i data-lucide="mail"></i>
+              <a href="mailto:eralim06@mail.ru" data-i18n="contact.email">Email</a>
+            </li>
+            <li>
+              <i data-lucide="github"></i>
+              <a href="https://github.com/Yeralim" target="_blank" rel="noopener" data-i18n="contact.github">GitHub</a>
+            </li>
+            <li>
+              <i data-lucide="linkedin"></i>
+              <a href="https://www.linkedin.com/in/yeralim-bolyskhan-a56563343/" target="_blank" rel="noopener" data-i18n="contact.linkedin">LinkedIn</a>
+            </li>
+          </ul>
+          <p class="privacy" data-i18n="contact.privacy">This site shares only information I chose to make public. It uses no cookies and no analytics; only your language choice is saved in your browser.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footer.copyright">&copy; 2026 Bolyskhan Yeralim. All rights reserved.</p>
+      <p class="credits" data-i18n="footer.credits">Fonts by Google Fonts, icons by Lucide.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

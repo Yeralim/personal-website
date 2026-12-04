@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "title": "Bolyskhan Yeralim — Computer Science Student",
+    "description": "Personal website of Bolyskhan Yeralim: computer science student at KBTU, robotics mentor and football player."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "subjects": "Subjects",
+    "robotics": "Robotics",
+    "activities": "Activities",
+    "projects": "Projects",
+    "plans": "Plans",
+    "contact": "Contact"
+  },
+  "header": {
+    "logo": "BY",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "langGroup": "Language"
+  },
+  "home": {
+    "greeting": "Hello, I am",
+    "name": "Bolyskhan Yeralim",
+    "intro": "3rd-year Computer Science and Software student at Kazakh-British Technical University (KBTU). I build software, mentor young robotics engineers and play football.",
+    "portraitAlt": "Portrait of Bolyskhan Yeralim",
+    "projectsBtn": "Projects",
+    "contactBtn": "Contact"
+  },
+  "about": {
+    "title": "About and Education",
+    "kbtuTitle": "Kazakh-British Technical University (KBTU), Almaty",
+    "kbtuText": "Computer Science and Software, 3rd year.",
+    "rphmsTitle": "Republican Physics and Mathematics School (RPhMS)",
+    "rphmsText": "Graduated with honours (diploma with distinction)."
+  },
+  "subjects": {
+    "title": "Completed Subjects",
+    "inProgress": "In progress",
+    "programming": "Programming",
+    "systems": "Systems",
+    "dataAi": "Data and AI",
+    "webSoftware": "Web and Software",
+    "mathematics": "Mathematics",
+    "science": "Science and Engineering",
+    "humanities": "Languages and Humanities",
+    "progPrinciples1": {
+      "name": "Programming Principles I",
+      "desc": "Fundamentals of programming: variables, conditions, loops and basic algorithms."
+    },
+    "progPrinciples2": {
+      "name": "Programming Principles II",
+      "desc": "Advanced programming practice with larger structured projects."
+    },
+    "oop": {
+      "name": "Object-Oriented Programming and Design",
+      "desc": "Classes, inheritance, polymorphism and the design of object-oriented systems."
+    },
+    "algorithms": {
+      "name": "Algorithms and Data Structures",
+      "desc": "Core data structures and algorithms for searching, sorting and graph problems."
+    },
+    "os": {
+      "name": "Operating Systems and System Programming",
+      "desc": "Processes, memory, file systems and programming close to the machine."
+    },
+    "architecture": {
+      "name": "Computer Architecture",
+      "desc": "How processors, memory and hardware components work together."
+    },
+    "databases": {
+      "name": "Databases",
+      "desc": "Relational data modelling, SQL queries and database design."
+    },
+    "ml": {
+      "name": "Introduction to Machine Learning",
+      "desc": "Basic models and methods of teaching computers from data."
+    },
+    "ai": {
+      "name": "Artificial Intelligence: Fundamentals and Applications",
+      "desc": "Core AI concepts and their practical applications."
+    },
+    "webDev": {
+      "name": "Web Development",
+      "desc": "Building websites and web applications for the client and the server."
+    },
+    "softwareEng": {
+      "name": "Software Engineering",
+      "desc": "Team development, requirements, testing and the software lifecycle."
+    },
+    "ict": {
+      "name": "Information and Communication Technologies",
+      "desc": "Modern tools, networks and technologies for working with information."
+    },
+    "calculus": {
+      "name": "Calculus 1 and 2",
+      "desc": "Limits, derivatives and integrals with their applications."
+    },
+    "linearAlgebra": {
+      "name": "Linear Algebra for Engineers",
+      "desc": "Vectors, matrices and systems of linear equations."
+    },
+    "discrete": {
+      "name": "Discrete Structures",
+      "desc": "Logic, sets, graphs and combinatorics for computer science."
+    },
+    "statistics": {
+      "name": "Statistics",
+      "desc": "Collecting, analysing and interpreting data."
+    },
+    "differential": {
+      "name": "Differential Equations",
+      "desc": "Equations describing change and their solution methods."
+    },
+    "physics": {
+      "name": "Physics I",
+      "desc": "Mechanics and the fundamental laws of nature."
+    },
+    "electrical": {
+      "name": "Foundations of Electrical Engineering I",
+      "desc": "Electric circuits, currents and basic electronic components."
+    },
+    "languages": {
+      "name": "English, Russian, Professional Kazakh",
+      "desc": "Academic and professional language skills."
+    },
+    "history": {
+      "name": "History of Kazakhstan",
+      "desc": "The history and culture of Kazakhstan."
+    },
+    "philosophy": {
+      "name": "Philosophy",
+      "desc": "Key ideas and schools of philosophical thought."
+    }
+  },
+  "robotics": {
+    "title": "Robotics and Mentoring",
+    "text": "I competed in FIRST Tech Challenge (FTC) Central Asia with my school robotics team. Today I mentor kids in robotics. I teach them LEGO building and coding, but also that FIRST is not only about robots: its main purpose is to motivate people to learn, to develop communication and soft skills, and to inspire others.",
+    "imgAlt": "Children building and programming a LEGO robot"
+  },
+  "activities": {
+    "title": "Football and Activities",
+    "text": "Football has been part of my life for years: I played for my school team and for the KBTU university team in my first year.",
+    "imgAlt": "Football on the pitch"
+  },
+  "projects": {
+    "title": "Projects",
+    "view": "View on GitHub",
+    "p1": {
+      "name": "Smart Campus Room Availability Checker",
+      "desc": "A Python module that checks whether a campus room can be booked: validates time and duration, detects overlapping bookings and blocked rooms. Built from acceptance criteria and covered by unit tests (Software Engineering course).",
+      "stack": "Stack"
+    },
+    "p2": {
+      "name": "Banking Database System",
+      "desc": "PostgreSQL database for a banking scenario: customers, accounts and transactions with constraints, a money-transfer stored procedure, reporting views, audit logging and performance indexes (Databases course).",
+      "stack": "Stack"
+    },
+    "p3": {
+      "name": "Online Shop REST API",
+      "desc": "Back-end API for an online shop with products and categories, built with Django REST Framework and tested with a Postman collection (Web Development course).",
+      "stack": "Stack"
+    },
+    "p4": {
+      "name": "Python Games and Phonebook (PP2)",
+      "desc": "Programming Principles II labs: Snake, Racer and Paint games in Pygame, plus a phonebook app connected to PostgreSQL.",
+      "stack": "Stack"
+    }
+  },
+  "plans": {
+    "title": "Future Plans",
+    "text": "In the coming years I want to keep growing academically and strengthen my results at KBTU. My next goal is an internship in my field, ideally in Data Science, where I can apply my background in mathematics, statistics, databases and machine learning to real data."
+  },
+  "contact": {
+    "title": "Contact",
+    "email": "Email",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "privacy": "This site shares only information I chose to make public. It uses no cookies and no analytics; only your language choice is saved in your browser."
+  },
+  "footer": {
+    "copyright": "© 2026 Bolyskhan Yeralim. All rights reserved.",
+    "credits": "Fonts by Google Fonts, icons by Lucide."
+  },
+  "notice": {
+    "loadError": "The translation file failed to load. Text may be incomplete."
+  }
+}
