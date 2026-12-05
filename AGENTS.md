@@ -60,6 +60,9 @@ Deployment: upload everything except `.git/` and `docs/` to `htdocs/` on Infinit
 - **AC-08** Tab reaches every interactive element with visible focus; all images have alt text.
 - **AC-09** Projects shows at least 3 projects, each with description, stack and a working link.
 
+## Cache busting
+After changing CSS, JS or lang files, bump the version in three places: `?v=` in `index.html` and `404.html`, and `ASSET_VERSION` in `js/i18n.js`. Otherwise visitors may see old files from the browser cache.
+
 ## Before you finish a task
 1. Run the key-check command above.
 2. Open the page at 360 px and 1366 px widths.

@@ -152,7 +152,7 @@ async def main():
         # T-13 Error handling: language file fails to load
         b, ctx, pg = await fresh(p)
         await load(pg, '?lang=en')
-        await pg.route('**/lang/kk.json', lambda r: r.abort())
+        await pg.route('**/lang/kk.json*', lambda r: r.abort())
         await pg.click('.lang-btn[data-lang="kk"]'); await pg.wait_for_timeout(1200)
         e = await pg.evaluate("({lang: document.documentElement.lang, h: document.querySelector('.nav-list a').textContent, notice: (()=>{const n=document.getElementById('load-notice'); return n && !n.hidden && n.getBoundingClientRect().height>0})()})")
         await pg.screenshot(path=f'{OUT}/T13_load_error_notice.png')

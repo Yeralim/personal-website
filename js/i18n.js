@@ -9,6 +9,9 @@
  */
 
 (function () {
+  // Bump together with ?v= in index.html after each deploy so browsers fetch fresh files.
+  var ASSET_VERSION = '20261205';
+
   var SUPPORTED = ['kk', 'ru', 'en'];
   var FALLBACK = 'en';
   var cache = {};      // lang -> parsed dictionary
@@ -17,7 +20,7 @@
 
   function fetchDict(lang) {
     if (cache[lang]) return Promise.resolve(cache[lang]);
-    return fetch('lang/' + lang + '.json')
+    return fetch('lang/' + lang + '.json?v=' + ASSET_VERSION)
       .then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
         return res.json();
