@@ -453,11 +453,11 @@ section h2 {
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--space-3);
+  align-items: start;
   background-color: var(--color-bg-raised);
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
   padding: var(--space-3);
-  align-items: center;
 }
 
 .media-card img {
@@ -469,6 +469,84 @@ section h2 {
 
 .media-card p {
   color: var(--color-text-muted);
+}
+
+/* Text blocks inside media cards */
+
+.media-body h3,
+.hobby-card h3,
+.skills-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: var(--space-1);
+  color: var(--color-text);
+}
+
+.media-body h3:not(:first-child) {
+  margin-top: var(--space-3);
+}
+
+.media-body p + p,
+.card-wide p + p {
+  margin-top: var(--space-2);
+}
+
+.hobby-card,
+.skills-card {
+  margin-top: var(--space-3);
+}
+
+.hobby-card p,
+.card-wide p {
+  color: var(--color-text-muted);
+}
+
+.highlights {
+  list-style: none;
+  margin: var(--space-2) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-1);
+}
+
+.highlights li {
+  position: relative;
+  padding-left: 22px;
+  color: var(--color-text-muted);
+}
+
+.highlights li::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0.6em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+}
+
+.skill-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.skill-list .tag {
+  font-size: 0.85rem;
+  padding: 5px 12px;
+}
+
+.skills-card {
+  margin-top: 0;
+  margin-bottom: var(--space-3);
+}
+
+.sub-heading {
+  font-size: 1.15rem;
+  margin-bottom: var(--space-2);
 }
 
 /* Projects */

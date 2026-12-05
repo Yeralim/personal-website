@@ -136,13 +136,25 @@
   },
   "robotics": {
     "title": "Robotics and Mentoring",
-    "text": "I competed in FIRST Tech Challenge (FTC) Central Asia with my school robotics team. Today I mentor kids in robotics. I teach them LEGO building and coding, but also that FIRST is not only about robots: its main purpose is to motivate people to learn, to develop communication and soft skills, and to inspire others.",
-    "imgAlt": "A LEGO robot on a robotics competition field"
+    "text": "I teach them building and coding, but also show that FIRST is not only about robots: its main purpose is to motivate people to learn, to develop communication and soft skills, and to inspire others.",
+    "imgAlt": "A LEGO robot on a robotics competition field",
+    "ftcTitle": "FIRST Tech Challenge, 2023",
+    "ftcText": "In 2023 I competed in FIRST Tech Challenge with my school robotics team. I was an engineer: I built the robot and kept improving it to make it faster, more capable and easier for us to control.",
+    "hl1": "Breakthrough Award: our team's award for significant progress in robotics.",
+    "hl2": "A competition trip to Astana, where three teams from our school took part.",
+    "hl3": "Another team from our school won the top honour, the Inspire Award, and a place at the FTC World Championship.",
+    "mentorTitle": "Mentoring",
+    "mentorText": "Today I am a robotics mentor for children aged 8–9. We work with LEGO SPIKE Prime and train for the robot game, where the robot has to complete 15 different missions in 2 minutes 30 seconds."
   },
   "activities": {
-    "title": "Football and Activities",
-    "text": "Football has been part of my life for years: I played for my school team and for the KBTU university team in my first year.",
-    "imgAlt": "Bolyskhan with his football team at the Alma Cup 2025 tournament (teammates' faces blurred for privacy)"
+    "title": "Football and Hobbies",
+    "imgAlt": "Bolyskhan with his football team at the Alma Cup 2025 tournament (teammates' faces blurred for privacy)",
+    "footballTitle": "Football",
+    "p1": "I have played football since early childhood, for my school and for different amateur teams. My position is left back.",
+    "p2": "A left back does not only defend the goal: attacks often start from this position. A modern full-back is a full part of the team's play and has to be useful both near his own goal and near the opponent's.",
+    "p3": "With the KBTU university team I played at the Alma Cup 2025 tournament, where we reached the quarter-finals, a good result for our team.",
+    "hikingTitle": "Hiking",
+    "hikingText": "I love hiking in the mountains with friends and climbing different peaks. We explore new routes, enjoy the views and spend time in nature. For me hiking is a way to stay active, rest from the daily routine and create memories with friends."
   },
   "projects": {
     "title": "Projects",
@@ -163,11 +175,16 @@
       "name": "Python Games and Phonebook (PP2)",
       "desc": "Programming Principles II labs: Snake, Racer and Paint games in Pygame, plus a phonebook app connected to PostgreSQL."
     },
-    "stack": "Stack"
+    "stack": "Stack",
+    "skillsTitle": "Skills",
+    "skillTesting": "Unit testing",
+    "listTitle": "Selected projects"
   },
   "plans": {
     "title": "Future Plans",
-    "text": "In the coming years I want to keep growing academically and strengthen my results at KBTU. My next goal is an internship in my field, ideally in Data Science, where I can apply my background in mathematics, statistics, databases and machine learning to real data."
+    "interest": "Data Science attracts me because it combines mathematics, programming and analytical thinking to solve real problems.",
+    "now": "Right now I am developing my skills in Python, SQL, statistics and machine learning through online courses and hands-on projects, and I want to keep improving my results at KBTU. My next step is an internship in Data Science.",
+    "future": "In the future I would like to gain experience at international energy and technology companies such as SLB, Baker Hughes or Shell. My long-term goal is a master's degree abroad in Data Science or Artificial Intelligence, and to contribute to the digital transformation of the energy industry."
   },
   "contact": {
     "title": "Contact",

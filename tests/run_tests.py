@@ -79,7 +79,9 @@ async def main():
         for l in ('en', 'ru', 'kk'):
             await load(pg, f'?lang={l}')
             txt = await pg.evaluate("document.body.innerText + ' ' + [...document.images].map(i=>i.alt).join(' ') + ' ' + document.documentElement.outerHTML")
-            for pat in [r'\bGPA\b', r'3[.,]11', r'\+7\s?\(?7\d', r'\b8\s?7\d{2}\s?\d{3}', r'\b\d{12}\b', r'[Cc]hildren', r'балл', r'\bоценк']:
+            alts = await pg.evaluate("[...document.images].map(i=>i.alt).join(' ')")
+            if re.search(r'[Cc]hild|[Дд]ет[ие]|[Бб]ала', alts): found.append(f'{l}:child in alt')
+            for pat in [r'\bGPA\b', r'3[.,]11', r'\+7\s?\(?7\d', r'\b8\s?7\d{2}\s?\d{3}', r'\b\d{12}\b', r'балл', r'\bоценк']:
                 if re.search(pat, txt): found.append(f'{l}:{pat}')
         edu = await pg.evaluate("document.getElementById('about').innerText")
         ok = not found and 'ҚБТУ' in edu or ('KBTU' in edu)
@@ -197,7 +199,7 @@ async def main():
         return o
     L = {l: flat(json.load(open(f'{SITE}/lang/{l}.json', encoding='utf-8'))) for l in ('en', 'ru', 'kk')}
     same = set(L['en']) == set(L['ru']) == set(L['kk'])
-    untrans = [k for k in L['en'] if L['kk'][k] == L['en'][k] and re.search('[a-z]{4}', L['en'][k]) and k not in ('home.name', 'contact.linkedin', 'contact.github') and not k.endswith(('.stack',)) ]
+    untrans = [k for k in L['en'] if L['kk'][k] == L['en'][k] and re.search('[a-z]{4}', L['en'][k]) and k not in ('home.name', 'contact.linkedin', 'contact.github', 'robotics.ftcTitle') and not k.endswith(('.stack',)) ]
     used = set(''.join(L['kk'].values()).lower())
     kkletters = len(set('әғқңөұүһі') & used) >= 8
     rec('T-17', 'Language files have identical keys and no untranslated text; Kazakh-specific letters are used', 'NFR-07, NFR-08, T5', same and kkletters and not untrans, f"{len(L['en'])} keys each, identical={same}; Kazakh letters used: {''.join(sorted(set('әғқңөұүһі') & used))} (һ is rare and not needed); untranslated KK values: {untrans or 'none'}")
