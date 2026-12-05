@@ -25,3 +25,4 @@ dist-ssr
 
 # Bolt.new metadata
 .bolt/
+tests/out/

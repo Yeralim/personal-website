@@ -29,6 +29,8 @@ js/404-i18n.js    small translation script for the 404 page
 lang/{kk,ru,en}.json   all site texts (105 identical keys)
 img/              optimized WebP images
 docs/             Mermaid UML sources (sequence and class diagrams)
+tests/            automated acceptance tests (Playwright)
+favicon.svg       site icon
 AGENTS.md         instructions for AI coding agents
 ```
 
@@ -38,6 +40,15 @@ The site loads JSON with `fetch`, so open it through a local server, not by doub
 python3 -m http.server 8000
 # then open http://localhost:8000
 ```
+
+## Tests
+Automated acceptance tests (Playwright, 19 checks mapped to AC/FR/NFR IDs):
+```bash
+pip install playwright && playwright install chromium
+python3 -m http.server 8000 &
+mkdir -p tests/out && python3 tests/run_tests.py http://localhost:8000 tests/out
+```
+Also checked: W3C Nu HTML Checker (0 errors), Lighthouse 100/100/100/100 (mobile and desktop).
 
 ## Deploy (InfinityFree)
 1. Log in to InfinityFree, open the account's File Manager (or connect via FTP).
