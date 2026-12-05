@@ -742,6 +742,12 @@ section h2 {
   .media-reverse img {
     order: 2;
   }
+
+  /* Long text next to one photo: keep the photo in view while reading */
+  .media-card img {
+    position: sticky;
+    top: 96px;
+  }
 }
 
 /* Desktop: photo left, text right in the hero */
