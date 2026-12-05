@@ -12,7 +12,7 @@ Static, one-page, trilingual (Kazakh / Russian / English) personal website of Bo
 1. Plain HTML5, CSS3 and vanilla JavaScript only. Never add React, Vite, Tailwind build, npm packages or a `package.json`.
 2. Never hard-code visible text in HTML or JS. Every string goes into `lang/en.json`, `lang/ru.json` and `lang/kk.json` with the **same key** in all three files.
 3. Never invent facts about the author (awards, numbers, projects, skills). If content is missing, add a `TODO:` placeholder and report it.
-4. Never publish GPA, grades, phone numbers, home address, student ID, or photos/names of children.
+4. Never publish GPA, grades, phone numbers, home address, student ID, children's names, or photos where a child can be recognised (blur faces and printed names).
 5. Never commit secrets, passwords or API keys.
 6. No inline styles and no inline scripts.
 7. No third-party scripts from CDNs; icons are inline SVG. The only external resource is the Inter font from Google Fonts.
@@ -54,7 +54,7 @@ Deployment: upload everything except `.git/` and `docs/` to `htdocs/` on Infinit
 - **AC-02** Choosing KK / RU / EN on any section changes all text (nav, buttons, `<title>`, alt, meta description) without reload and keeps the scroll position.
 - **AC-03** After reload the last chosen language is restored.
 - **AC-04** Education shows KBTU, major, RPhMS with honours — no GPA or grades.
-- **AC-05** Robotics shows FTC Central Asia and the mentoring role; no children's faces or names.
+- **AC-05** Robotics shows FTC 2023 and the mentoring role; children appear only with blurred faces and without names.
 - **AC-06** At 360 px the burger menu lists all sections; no horizontal overflow from 360 to 1920 px.
 - **AC-07** Contact has only email and profile links; no phone or address.
 - **AC-08** Tab reaches every interactive element with visible focus; all images have alt text.

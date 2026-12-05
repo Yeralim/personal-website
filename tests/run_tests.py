@@ -80,12 +80,16 @@ async def main():
             await load(pg, f'?lang={l}')
             txt = await pg.evaluate("document.body.innerText + ' ' + [...document.images].map(i=>i.alt).join(' ') + ' ' + document.documentElement.outerHTML")
             alts = await pg.evaluate("[...document.images].map(i=>i.alt).join(' ')")
-            if re.search(r'[Cc]hild|[Дд]ет[ие]|[Бб]ала', alts): found.append(f'{l}:child in alt')
+            alt_list = await pg.evaluate("[...document.images].map(i=>i.alt)")
+            for a in alt_list:
+                # children may appear only with blurred faces, and the alt text must say so
+                if re.search(r'[Cc]hild|[Дд]ет[ие]|[Бб]ала', a) and not re.search(r'blur|размыт|бұлыңғыр', a):
+                    found.append(f'{l}:child without blur in alt')
             for pat in [r'\bGPA\b', r'3[.,]11', r'\+7\s?\(?7\d', r'\b8\s?7\d{2}\s?\d{3}', r'\b\d{12}\b', r'балл', r'\bоценк']:
                 if re.search(pat, txt): found.append(f'{l}:{pat}')
         edu = await pg.evaluate("document.getElementById('about').innerText")
         ok = not found and 'ҚБТУ' in edu or ('KBTU' in edu)
-        rec('T-06', 'No GPA, grades, phone, ID or children references in any language; Education shows KBTU and RPhMS', 'AC-04, AC-05, AC-07, NFR-04', not found and ('РФММ' in edu or 'RPhMS' in edu), f"forbidden patterns found: {found or 'none'}")
+        rec('T-06', 'No GPA, grades, phone or ID in any language; children only with blurred faces; Education shows KBTU and RPhMS', 'AC-04, AC-05, AC-07, NFR-04', not found and ('РФММ' in edu or 'RPhMS' in edu), f"forbidden patterns found: {found or 'none'}")
 
         # T-07 Contact links (AC-07)
         await load(pg, '?lang=en')
