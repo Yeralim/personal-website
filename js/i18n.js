@@ -115,6 +115,15 @@
     if (notice) notice.hidden = false;
   }
 
+  function sectionInView() {
+    if (window.scrollY < 10) return null; // at the top: nothing to keep in place
+    var sections = document.querySelectorAll('main section');
+    for (var i = 0; i < sections.length; i++) {
+      if (sections[i].getBoundingClientRect().bottom > 80) return sections[i];
+    }
+    return null;
+  }
+
   function setLanguage(lang) {
     if (SUPPORTED.indexOf(lang) === -1) lang = FALLBACK;
 
@@ -126,7 +135,15 @@
         try { localStorage.setItem('lang', lang); } catch (e) { /* ignore */ }
         var notice = document.getElementById('load-notice');
         if (notice) notice.hidden = true;
+
+        // Keep the section the visitor is reading at the same place on screen:
+        // translated text above it can be longer or shorter and would push it.
+        var anchor = sectionInView();
+        var topBefore = anchor ? anchor.getBoundingClientRect().top : 0;
         apply(lang);
+        if (anchor) {
+          window.scrollBy(0, anchor.getBoundingClientRect().top - topBefore);
+        }
       })
       .catch(function () {
         // A dictionary failed to load: keep the current language and notify.
