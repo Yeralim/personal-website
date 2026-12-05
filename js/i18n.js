@@ -74,7 +74,7 @@
         } else {
           console.warn('i18n: unknown key "' + key + '"');
         }
-        return;
+        // no return here: the same element may also have translated attributes
       }
       // attribute translations
       ['alt', 'aria-label', 'placeholder', 'title'].forEach(function (attr) {

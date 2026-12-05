@@ -17,7 +17,8 @@
     "logo": "BY",
     "menuOpen": "Мәзірді ашу",
     "menuClose": "Мәзірді жабу",
-    "langGroup": "Тіл"
+    "langGroup": "Тіл",
+    "logoLabel": "BY, Болысхан Ерәлім, жоғарыға"
   },
   "home": {
     "greeting": "Сәлеметсіз бе, мен —",

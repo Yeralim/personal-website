@@ -17,7 +17,8 @@
     "logo": "BY",
     "menuOpen": "Open menu",
     "menuClose": "Close menu",
-    "langGroup": "Language"
+    "langGroup": "Language",
+    "logoLabel": "BY, Bolyskhan Yeralim, back to top"
   },
   "home": {
     "greeting": "Hello, I am",
