@@ -144,7 +144,12 @@
     "hl2": "A competition trip to Astana, where three teams from our school took part.",
     "hl3": "Another team from our school won the top honour, the Inspire Award, and a place at the FTC World Championship.",
     "mentorTitle": "Mentoring",
-    "mentorText": "Today I am a robotics mentor for children aged 8–9. We work with LEGO SPIKE Prime and prepare for FIRST LEGO League (FLL): in its robot game the robot has to complete 15 different missions in 2 minutes 30 seconds."
+    "mentorText": "Today I am a robotics mentor for children aged 8–9. We work with LEGO SPIKE Prime and prepare for FIRST LEGO League (FLL): in its robot game the robot has to complete 15 different missions in 2 minutes 30 seconds.",
+    "reviewsTitle": "What parents say",
+    "review1": "“Thank you very much […] for your work and your contribution to our children! Everything is still ahead. We keep working, getting stronger and preparing for January. Let this experience be good motivation for us.”",
+    "review2": "“[…] Yeralim agai, thank you so much for your work, patience and contribution to our children's development! Today, unfortunately, we did not win a prize, but we gained valuable experience and do not lose hope. Thank you for all the opportunities you give our children! God willing, a new victory awaits us in January!”",
+    "reviewAuthor": "— parent of a student",
+    "reviewsNote": "Messages from the parents' group chat, original in Russian, translated by the site author. Names of other people are removed […]."
   },
   "activities": {
     "title": "Football and Hobbies",

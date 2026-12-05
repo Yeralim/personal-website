@@ -117,7 +117,7 @@
 
   function sectionInView() {
     if (window.scrollY < 10) return null; // at the top: nothing to keep in place
-    var sections = document.querySelectorAll('main section');
+    var sections = document.querySelectorAll('main > section');
     for (var i = 0; i < sections.length; i++) {
       if (sections[i].getBoundingClientRect().bottom > 80) return sections[i];
     }
