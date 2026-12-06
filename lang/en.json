@@ -34,9 +34,18 @@
     "kbtuText": "Computer Science and Software, 3rd year.",
     "rphmsTitle": "Republican Physics and Mathematics School (RPhMS)",
     "rphmsText": "Graduated with honours (diploma with distinction).",
-    "kbtuInfo": "A technical university in Almaty, founded in 2001.",
+    "kbtuInfo": "A technical university in Almaty.",
     "rphmsInfo": "A specialised physics and mathematics school in Almaty.",
-    "officialSite": "Official website"
+    "officialSite": "Official website",
+    "kbtuFact1": "The main building stands on Astana Square (the Old Square) at 59 Tole Bi Street, in the historic centre of Almaty.",
+    "kbtuFact2": "The building was designed by architect Boris Rubanenko: construction began in 1938, stopped during the Second World War and was completed in 1957. It is a listed architectural monument.",
+    "kbtuFact3": "It housed the Supreme Soviet of the Kazakh SSR and later the Parliament; on 16 December 1991 the Law on the State Independence of Kazakhstan was adopted here.",
+    "kbtuFact4": "KBTU was founded in 2001 by a government decree, under an agreement between the Ministry of Education and Science and the British Council; teaching is in English.",
+    "rphmsFact1": "The school was opened in 1972 by a decree of the Council of Ministers of the Kazakh SSR; since 1990 it has borne the name of academician O. Zhautykov.",
+    "rphmsFact2": "It is known as one of the main schools for Kazakhstan's IT industry: students learned programming here as early as the 1970s.",
+    "rphmsFact3": "Graduates include Kaspi.kz co-founder Vyacheslav Kim, Yandex co-founders Arkady Volozh and Ilya Segalovich, and venture investor Murat Abdrakhmanov.",
+    "rphmsFact4": "It became the first school in Central Asia with the status of an Apple Authorized Training Center for Education.",
+    "factsTitle": "Interesting facts"
   },
   "subjects": {
     "title": "Completed Subjects",

@@ -551,6 +551,16 @@ section h2 {
   text-decoration: underline;
 }
 
+.facts-title {
+  margin-top: var(--space-2);
+  font-size: 1rem;
+  color: var(--color-text);
+}
+
+.facts {
+  font-size: 0.95rem;
+}
+
 /* Text blocks inside media cards */
 
 .media-body h3,
