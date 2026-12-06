@@ -532,6 +532,25 @@ section h2 {
   color: var(--color-text-muted);
 }
 
+.card-info {
+  margin-top: var(--space-1);
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+.card-link {
+  display: inline-block;
+  margin-top: var(--space-2);
+  color: var(--color-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.card-link:hover,
+.card-link:focus-visible {
+  text-decoration: underline;
+}
+
 /* Text blocks inside media cards */
 
 .media-body h3,

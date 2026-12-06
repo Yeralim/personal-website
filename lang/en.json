@@ -33,7 +33,10 @@
     "kbtuTitle": "Kazakh-British Technical University (KBTU), Almaty",
     "kbtuText": "Computer Science and Software, 3rd year.",
     "rphmsTitle": "Republican Physics and Mathematics School (RPhMS)",
-    "rphmsText": "Graduated with honours (diploma with distinction)."
+    "rphmsText": "Graduated with honours (diploma with distinction).",
+    "kbtuInfo": "A technical university in Almaty, founded in 2001.",
+    "rphmsInfo": "A specialised physics and mathematics school in Almaty.",
+    "officialSite": "Official website"
   },
   "subjects": {
     "title": "Completed Subjects",

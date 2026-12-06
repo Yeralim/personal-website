@@ -10,7 +10,7 @@
 
 (function () {
   // Bump together with ?v= in index.html after each deploy so browsers fetch fresh files.
-  var ASSET_VERSION = '20261205c';
+  var ASSET_VERSION = '20261206';
 
   var SUPPORTED = ['kk', 'ru', 'en'];
   var FALLBACK = 'en';
